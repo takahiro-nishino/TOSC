@@ -1,7 +1,8 @@
 # TOSC
 TCR Occurrence Score-conditioned regression for T-cell receptor repertoire-wide association studies
 
-
+## Tutorial
+A step-by-step tutorial with an example dataset is available in the tutorial/ directory (TOSC_regression_tutorial.ipynb).
 
 ## License
 
