@@ -5,7 +5,7 @@ TCR Occurrence Score-conditioned regression for T-cell receptor repertoire-wide 
 TOSC (**T**CR **O**ccurrence **S**core-**C**onditioned) regression is a statistical framework designed to identify phenotype-associated　clonotypes while controlling for confounding effects from Human Leukocyte Antigen (HLA) genotypes. By conditioning on pre-computed TCR Occurrence Scores (TOS) derived from an independent reference cohort, TOSC regression effectively attenuates *P*-value inflation caused by HLA allele imbalance between phenotype groups.
 
 <p align="center">
-  <img src="images/overview.png" alt="Overview of TOS and TOSC regression" width="850">
+  <img src="images/TOS_overview.png" alt="Overview of TOS and TOSC regression" width="850">
 </p>
 
 * **Left panel — TCR Occurrence Score ($\text{TOS}_{ij}$):** For each donor $i$ and clonotype $j$, $\text{TOS}_{ij}$ aggregates the association statistics between $\text{TCR}_j$ and all HLA alleles carried by donor $i$, learned from an independent reference cohort. This summarizes an individual's HLA-driven propensity to harbor $\text{TCR}_j$ into a single continuous covariate.
