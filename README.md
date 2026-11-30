@@ -2,7 +2,14 @@
 TCR Occurrence Score-conditioned regression for T-cell receptor repertoire-wide association studies
 
 ## What is the purpose of TOSC regression?
-TOSC (TCR Occurrence Score-Conditioned) regression is a statistical framework designed to identify phenotype-associated　clonotypes while controlling for confounding effects from Human Leukocyte Antigen (HLA) genotypes. By conditioning on pre-computed TCR Occurrence Scores (TOS) derived from an independent reference cohort, TOSC regression effectively attenuates *p*-value inflation caused by HLA allele imbalance between phenotype groups.
+TOSC (**T**CR **O**ccurrence **S**core-**C**onditioned) regression is a statistical framework designed to identify phenotype-associated　clonotypes while controlling for confounding effects from Human Leukocyte Antigen (HLA) genotypes. By conditioning on pre-computed TCR Occurrence Scores (TOS) derived from an independent reference cohort, TOSC regression effectively attenuates *P*-value inflation caused by HLA allele imbalance between phenotype groups.
+
+<p align="center">
+  <img src="images/overview.png" alt="Overview of TOS and TOSC regression" width="850">
+</p>
+
+* **Left panel — TCR Occurrence Score ($\text{TOS}_{ij}$):** For each donor $i$ and clonotype $j$, $\text{TOS}_{ij}$ aggregates the association statistics between $\text{TCR}_j$ and all HLA alleles carried by donor $i$, learned from an independent reference cohort. This summarizes an individual's HLA-driven propensity to harbor $\text{TCR}_j$ into a single continuous covariate.
+* **Right panel — TOS-conditioned (TOSC) regression:** By including $\text{TOS}_{ij}$ as a covariate in the regression model (e.g., a complementary log-log model accounting for sequencing depth $N_i$), TOSC regression blocks the confounding path mediated by HLA alleles and isolates the direct association between $\text{TCR}_j$ and the phenotype of interest.
 
 ## Tutorial
 A step-by-step tutorial with an example dataset is available in the tutorial/ directory (TOSC_regression_tutorial.ipynb).
