@@ -1,4 +1,4 @@
-
+.jupyter/
 .env
 .env.*
 .envrc
