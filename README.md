@@ -12,7 +12,12 @@ TOSC (**T**CR **O**ccurrence **S**core-**C**onditioned) regression is a statisti
 * **Right panel — TOS-conditioned (TOSC) regression:** By including $\text{TOS}_{ij}$ as a covariate in the regression model (e.g., a complementary log-log model accounting for sequencing depth $N_i$), TOSC regression blocks the confounding path mediated by HLA alleles and isolates the direct association between $\text{TCR}_j$ and the phenotype of interest.
 
 ## Tutorial
-A step-by-step tutorial with an example dataset is available in the tutorial/ directory (TOSC_regression_tutorial.ipynb).
+A step-by-step tutorial with an example dataset is available in the tutorial/ directory ([TOSC regression tutorial](tutorial/TOSC_regression_tutorial.ipynb)).
+
+## Reference Data for TOS Calculation
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.xxxxxxx.svg)](https://doi.org/10.5281/zenodo.xxxxxxx)
+
+The TCR–HLA association statistics computed from the CMV-positive reference cohort—which can be directly used to calculate TCR Occurrence Scores (TOS)—are archived on Zenodo ([https://doi.org/10.5281/zenodo.xxxxxxx](https://doi.org/10.5281/zenodo.xxxxxxx)).
 
 ## Citation
 If you use this repository, please cite the following preprint (or forthcoming publication):
