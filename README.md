@@ -22,9 +22,9 @@ The TCR–HLA association statistics computed from the CMV-positive reference co
 ## Citation
 If you use this repository, please cite the following preprint (or forthcoming publication):
 
-A statistical framework for case-control T-cell receptor repertoire-wide association studies in HLA-related diseases: conditioning on HLA effects via TCR Occurrence Score
-Takahiro Nishino, Kazuyoshi Ishigaki
-bioRxiv 2026.12.01.770426; doi: https://doi.org/10.64898/2026.12.01.770426
+> **A statistical framework for case-control T-cell receptor repertoire-wide association studies in HLA-related diseases: conditioning on HLA effects via TCR Occurrence Score**  
+> Takahiro Nishino and Kazuyoshi Ishigaki  
+> *bioRxiv* (2026) | DOI: [10.64898/2026.12.01.770426](https://doi.org/10.64898/2026.12.01.770426)
 
 
 ## License
