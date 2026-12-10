@@ -15,12 +15,16 @@ TOSC (**T**CR **O**ccurrence **S**core-**C**onditioned) regression is a statisti
 A step-by-step tutorial with an example dataset is available in the tutorial/ directory ([TOSC regression tutorial](tutorial/TOSC_regression_tutorial.ipynb)).
 
 ## Reference Data for TOS Calculation
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.xxxxxxx.svg)](https://doi.org/10.5281/zenodo.xxxxxxx)
+[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24994326.svg)](https://doi.org/10.5281/zenodo.24994326)
 
-The TCR–HLA association statistics computed from the CMV-positive reference cohort—which can be directly used to calculate TCR Occurrence Scores (TOS)—are archived on Zenodo ([https://doi.org/10.5281/zenodo.xxxxxxx](https://doi.org/10.5281/zenodo.xxxxxxx)).
+The TCR–HLA association statistics computed from the CMV-positive reference cohort—which can be directly used to calculate TCR Occurrence Scores (TOS)—are archived on Zenodo ([https://doi.org/10.5281/zenodo.24994326](https://doi.org/10.5281/zenodo.24994326)).
 
 ## Citation
 If you use this repository, please cite the following preprint (or forthcoming publication):
+
+A statistical framework for case-control T-cell receptor repertoire-wide association studies in HLA-related diseases: conditioning on HLA effects via TCR Occurrence Score
+Takahiro Nishino, Kazuyoshi Ishigaki
+bioRxiv 2026.12.01.770426; doi: https://doi.org/10.64898/2026.12.01.770426
 
 
 ## License
